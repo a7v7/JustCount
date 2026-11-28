@@ -100,6 +100,10 @@ build/release/justcount tests/clicks
 - Subfolders aren't searched when you give it a directory.
 - Paths longer than 260 characters aren't supported.
 
+## See also
+
+[JustPlay](https://github.com/a7v7/JustPlay), JustCount's cousin. Give it a WAV file and it plays it.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
