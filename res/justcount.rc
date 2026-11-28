@@ -1,0 +1,23 @@
+#include <windows.h>
+#include <commctrl.h>
+#include "resource.h"
+
+// Explorer shows the first icon in the executable.
+IDI_APP ICON "justcount.ico"
+
+// Modern common controls (for the results table) and sharp text on high-DPI screens.
+CREATEPROCESS_MANIFEST_RESOURCE_ID RT_MANIFEST "justcount.manifest"
+
+// Results window for justcountw.exe.
+IDD_RESULTS DIALOGEX 0, 0, 360, 206
+STYLE DS_MODALFRAME | DS_CENTER | DS_SHELLFONT | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "JustCount"
+FONT 9, "Segoe UI"
+BEGIN
+    LTEXT           "", IDC_HEADLINE, 10, 8, 340, 18, SS_NOPREFIX
+    CONTROL         "", IDC_TABLE, "SysListView32",
+                    LVS_REPORT | LVS_NOSORTHEADER | LVS_SHOWSELALWAYS | WS_BORDER | WS_TABSTOP,
+                    10, 30, 340, 126
+    LTEXT           "", IDC_NOTE, 10, 161, 340, 22, SS_NOPREFIX
+    DEFPUSHBUTTON   "OK", IDOK, 300, 185, 50, 14
+END
